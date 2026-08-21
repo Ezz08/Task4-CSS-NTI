@@ -1,0 +1,237 @@
+.nav {
+    background-color: black;
+    height: 75px;
+    font-size: 40px;
+    padding-top: 30px;
+    text-align: center;
+    padding-left: 20px;
+}
+
+
+body {
+    margin: 0;
+}
+
+.nav a {
+    text-decoration: none;
+    color: white;
+    padding: 22px;
+}
+
+.nav a:hover {
+    background-color: white;
+    color: black;
+}
+
+.dropdown {
+    display: inline-block;
+
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 20px;
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.dropdown-menu a:hover {
+    background-color: white;
+}
+
+.dropdown a:hover {
+    .dropdown-menu{
+        display: block;
+    }
+}
+
+.dropdown-menu {
+    display: none;
+    width: 200px;
+    background-color: white;
+}
+
+.icon {
+    color: white;
+    display: inline-block;
+    padding-left: 2100px;
+
+}
+
+.parent-hero{
+    margin-top: 130px;
+    margin-bottom: 120px;
+}
+
+.texts{
+    text-align: center;
+    font-size: 40px;
+    margin-inline: 750px;
+    
+}
+
+.image{
+    display: inline-block;
+    text-align: center;
+    font-size: 30px;
+    margin-inline: 340px;
+    margin-top: 80px;
+}
+
+.image img{
+    width: 320px;
+}
+
+.parent-tour{
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 40px;
+    padding-bottom: 220px;
+}
+
+.card{
+    display: inline-block;
+    color: black;
+    background-color: white;
+    margin: 0 10px;
+    width: 700px;
+    height: 1310px;
+}
+
+.card img{
+    width: 100%;
+}
+
+
+.texts-tour{
+    padding-top: 120px;
+}
+
+.banner {
+    background-color: white;
+    padding: 12px 12px;
+    color: #555;
+    width: 71.4%;
+    margin-inline: auto;
+    margin-bottom: 50px;
+}
+
+.banner__row {
+    height: 49px;
+    line-height: 49px;
+    border-bottom: 1px solid #ddd;
+    padding-inline: 120px;
+}
+
+.banner__month-n{
+    padding-right: 1220px;
+}
+
+
+.banner__month {
+    display: inline-block;
+    width: 95px;
+    padding-right: 1220px;
+}
+
+.banner__status {
+    display: inline-block;
+    background-color: #f44336;
+    color: white;
+}
+
+.banner__number {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: black;
+    color: white;
+    text-align: center;
+    line-height: 30px;
+    padding: 15px;
+}
+
+.buy{
+    background-color: black;
+    width: 30%;
+    padding: 12px;
+}
+
+.buy a{
+    color: white;
+    text-decoration: none;
+}
+
+.buy a:hover{
+    color: black;
+    background-color: gray;
+}
+
+.contact{
+    font-size: 50px;
+    margin-bottom: 220px;
+}
+
+.contact__text{
+    text-align: center;
+    margin-top: 120px;
+}
+
+
+.section i, 
+.section p{
+    display: inline-block;
+}
+
+.left,
+.right {
+    display: inline-block;
+    margin-inline: 120px;
+    
+}
+
+.right{
+    font-size: 30px;
+    
+}
+
+.right a{
+    margin-left: 283px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+}
+
+.right a:hover{
+    color: black;
+    background-color: gray;
+}
+
+.right input{
+    font-size: inherit;
+    width: 60%;
+    margin-bottom: 62px;
+    margin-left: 283px;
+}
+
+.parent-footer{
+    text-align: center;
+    font-size: 50px;
+    margin: 120px;
+}
+
+.icons-footer i:hover{
+    color: gray;
+}
+
+.w3c a{
+    text-decoration: none;
+    color: gray;
+}
+
+
+
