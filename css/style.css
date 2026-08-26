@@ -15,13 +15,13 @@ body {
     font-size: 25px;
 }
 
-.nav > a {
+.nav>a {
     text-decoration: none;
     color: white;
     padding: 25px 20px;
 }
 
-.nav > a:hover {
+.nav>a:hover {
     background-color: white;
     color: black;
 }
@@ -33,13 +33,13 @@ body {
     flex-direction: column;
 }
 
-.dropdown > a {
+.dropdown>a {
     text-decoration: none;
     color: white;
     padding: 25px 20px;
 }
 
-.dropdown > a:hover {
+.dropdown>a:hover {
     background-color: white;
     color: black;
 }
@@ -79,6 +79,35 @@ body {
 
 
 /* ================= HOME ================= */
+
+.parent-image {
+    background-color: gray;
+    background-image: url(../img/map.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    animation: img 3s infinite alternate;
+}
+
+@keyframes img {
+    0% {
+        background-image: url(../img/map.jpg);
+    }
+
+    30%{
+        background-image: url(../img/Screenshot\ 2026-07-17\ 181838.png)
+    }
+
+    60%{
+        background-image: url(../img/Screenshot\ 2026-07-10\ 093744.png)
+    }
+
+    100%{
+        background-image: url(../img/map.jpg);
+    }
+
+
+}
 
 .parent-hero {
     margin-top: 130px;
