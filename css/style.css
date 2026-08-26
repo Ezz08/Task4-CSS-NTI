@@ -377,3 +377,179 @@ body {
     text-decoration: none;
     color: gray;
 }
+
+
+@media (max-width: 768px) {
+
+
+    .nav {
+        min-height: 60px;
+        padding: 0;
+        font-size: 15px;
+    }
+
+    .nav  a {
+        padding: 20px 10px;
+    }
+
+    .dropdown  a {
+        padding: 20px 10px;
+    }
+
+    .dropdown-menu {
+        width: 150px;
+    }
+
+    .dropdown-menu a {
+        padding: 15px;
+        font-size: 15px;
+    }
+
+    .icon {
+        padding: 20px 15px;
+    }
+
+
+    .parent-image {
+        height: 50vh;
+    }
+
+
+    .parent-hero {
+        margin-top: 60px;
+        margin-bottom: 80px;
+    }
+
+    .texts {
+        width: 90%;
+        font-size: 18px;
+    }
+
+    .texts h2 {
+        font-size: 28px;
+    }
+
+    .images {
+        flex-direction: column;
+        gap: 30px;
+        margin-top: 50px;
+    }
+
+    .image {
+        font-size: 20px;
+    }
+
+    .image img {
+        width: 70%;
+    }
+
+    .parent-tour {
+        font-size: 18px;
+        padding-bottom: 100px;
+    }
+
+    .texts-tour {
+        padding-top: 70px;
+    }
+
+    .texts-tour h2 {
+        font-size: 28px;
+    }
+
+    .banner {
+        width: 85%;
+        box-sizing: border-box;
+        padding: 5px;
+    }
+
+    .banner__row {
+        padding: 0 15px;
+    }
+
+    .banner__month {
+        width: 100px;
+    }
+
+    .banner__status {
+        padding: 4px 7px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .card {
+        width: 85%;
+    }
+
+    .card-text {
+        padding: 15px;
+    }
+
+    .buy {
+        margin: 0 0 15px 15px;
+    }
+
+
+    .contact {
+        font-size: 20px;
+        margin-bottom: 100px;
+    }
+
+    .contact__text {
+        margin-top: 70px;
+    }
+
+    .contact__text h2 {
+        font-size: 28px;
+    }
+
+    .about {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 40px;
+        margin: 50px 10%;
+    }
+
+    .left {
+        font-size: 18px;
+    }
+
+    .section {
+        gap: 15px;
+    }
+
+    .right {
+        width: 100%;
+        font-size: 18px;
+    }
+
+    .right form {
+        gap: 15px;
+    }
+
+    .right a {
+        align-self: flex-end;
+        margin-top: 15px;
+        padding: 10px 15px;
+    }
+
+
+    .map img {
+        width: 100%;
+        height: auto;
+    }
+
+
+    .parent-footer {
+        font-size: 20px;
+        margin: 70px 20px;
+    }
+
+    .icons-footer {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
